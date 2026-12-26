@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Bai09_UDPMulticast" default="default" basedir=".">
+    <description>Builds, tests, and runs the project Bai09_UDPMulticast.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
+

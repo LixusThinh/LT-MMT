@@ -1,0 +1,18 @@
+# Nested separate repository
+TH_LTMMT/
+
+# NetBeans / Java build artifacts
+**/build/
+**/dist/
+**/nbproject/private/
+*.class
+*.jar
+
+# Runtime generated output folders
+downloaded_images/
+server_uploads_bt03/
+ftp_server_root/
+udp_server_files/
+udp_server_bt03/
+multicast_received_files/
+multicast_received_videos/

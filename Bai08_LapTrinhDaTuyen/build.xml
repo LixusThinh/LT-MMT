@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Bai08_LapTrinhDaTuyen" default="default" basedir=".">
+    <description>Builds, tests, and runs the project Bai08_LapTrinhDaTuyen.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

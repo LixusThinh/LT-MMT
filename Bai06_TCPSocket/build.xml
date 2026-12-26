@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Bai06_TCPSocket" default="default" basedir=".">
+    <description>Builds, tests, and runs the project Bai06_TCPSocket.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
+
